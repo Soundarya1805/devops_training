@@ -1,0 +1,19 @@
+this is the first demo file
+cat > demo2.txt
+this is the second demo file
+cat > demo3.txt
+this is 3rd demo file
+git add.
+
+
+
+
+
+
+
+
+
+
+
+
+
